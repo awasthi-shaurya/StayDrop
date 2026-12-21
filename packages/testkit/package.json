@@ -1,0 +1,11 @@
+{
+  "name": "@staydrop/testkit",
+  "private": true,
+  "version": "0.1.0",
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "dependencies": {
+    "@staydrop/contracts": "workspace:*"
+  }
+}

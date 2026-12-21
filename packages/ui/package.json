@@ -1,0 +1,34 @@
+{
+  "name": "@staydrop/ui",
+  "private": true,
+  "version": "0.1.0",
+  "exports": {
+    "./tokens.css": "./src/tokens.css",
+    "./button": "./src/button.tsx",
+    "./form-field": "./src/form-field.tsx",
+    "./dialog": "./src/dialog.tsx",
+    "./status-badge": "./src/status-badge.tsx",
+    "./price-display": "./src/price-display.tsx",
+    "./accessible-table": "./src/accessible-table.tsx",
+    "./empty-state": "./src/empty-state.tsx",
+    "./typography": "./src/typography.ts"
+  },
+  "dependencies": {
+    "@staydrop/contracts": "workspace:*",
+    "@staydrop/i18n": "workspace:*",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.511.0",
+    "motion": "^12.12.0",
+    "radix-ui": "^1.4.2",
+    "tailwind-merge": "^3.3.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "hooks": {
+    "stop": [
+      {
+        "type": "command",
+        "command": "node scripts/post-prompt-doc-sync.mjs --from-hook",
+        "timeout": 15,
+        "loop_limit": 1,
+        "failClosed": true
+      }
+    ]
+  }
+}

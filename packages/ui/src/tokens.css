@@ -1,0 +1,79 @@
+/* StayDrop Design Tokens — Editorial Travel Intelligence */
+:root {
+  /* Core Palette (60% warm neutrals / 30% teal, white, sage / 10% accents) */
+  --sd-paper: #f5f2ea;
+  --sd-ink: #172c2d;
+  --sd-teal: #1d646c;
+  --sd-teal-hover: #164f55;
+  --sd-terracotta: #ea8068;
+  --sd-terracotta-ink: #9f3c26;
+  --sd-surface: #ffffff;
+  --sd-sage: #dae5df;
+  --sd-secondary-text: #687571;
+  /* Accessible muted ink on #F5F2EA Warm Paper (>= 4.5:1 WCAG AA) */
+  --sd-muted: #55625e;
+  --sd-border: #dedcd3;
+  --sd-paper-subtle: #eceae2;
+
+  /* Semantic Status Pairs (verified >= 4.5:1 WCAG AA) */
+  --sd-success-bg: #e6f2ec;
+  --sd-success-fg: #145338;
+  --sd-success-border: #b6d9c7;
+
+  --sd-warning-bg: #fdf3df;
+  --sd-warning-fg: #7a4b00;
+  --sd-warning-border: #e8cfa0;
+
+  --sd-error-bg: #fcece9;
+  --sd-error-fg: #8f261a;
+  --sd-error-border: #ebc0b8;
+
+  --sd-info-bg: #e7f1f2;
+  --sd-info-fg: #154e55;
+  --sd-info-border: #b7d3d6;
+
+  --sd-neutral-bg: #eceae2;
+  --sd-neutral-fg: #4a5552;
+  --sd-neutral-border: #dedcd3;
+
+  /* Focus Ring (>= 3:1 contrast against adjacent paper/white/sage surfaces) */
+  --sd-focus-ring: #1d646c;
+
+  /* Modest Radius Tokens (not pill-everywhere) */
+  --sd-radius-sm: 0.25rem; /* 4px */
+  --sd-radius-md: 0.375rem; /* 6px */
+  --sd-radius-lg: 0.5rem; /* 8px */
+  --sd-radius-xl: 0.625rem; /* 10px */
+
+  /* Restrained Shadows */
+  --sd-shadow-xs: 0 1px 2px rgba(23, 44, 45, 0.05);
+  --sd-shadow-sm: 0 4px 12px rgba(23, 44, 45, 0.07);
+
+  /* Motion Duration Tokens */
+  --sd-duration-micro: 120ms;
+  --sd-duration-fast: 165ms;
+  --sd-duration-normal: 220ms;
+  --sd-duration-medium: 360ms;
+  --sd-duration-slow: 620ms;
+
+  /* shadcn/Radix Semantic Mapping */
+  --background: var(--sd-paper);
+  --foreground: var(--sd-ink);
+  --card: var(--sd-surface);
+  --card-foreground: var(--sd-ink);
+  --popover: var(--sd-surface);
+  --popover-foreground: var(--sd-ink);
+  --primary: var(--sd-teal);
+  --primary-foreground: var(--sd-surface);
+  --secondary: var(--sd-sage);
+  --secondary-foreground: var(--sd-ink);
+  --muted: var(--sd-paper-subtle);
+  --muted-foreground: var(--sd-muted);
+  --accent: var(--sd-terracotta);
+  --accent-foreground: var(--sd-ink);
+  --destructive: var(--sd-error-fg);
+  --destructive-foreground: var(--sd-surface);
+  --border: var(--sd-border);
+  --input: var(--sd-border);
+  --ring: var(--sd-focus-ring);
+}
